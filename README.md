@@ -43,3 +43,9 @@ herdr-app check "$PWD/mods/git-review"
 ## Origin
 
 Adapted from the Changes mod shipped with Herdr Desktop. See [RECIPE.md](RECIPE.md) for the interface and implementation details.
+
+## License / Licença
+
+Original contributions to Git Review are licensed under the [MIT License](LICENSE). Code adapted from Herdr remains subject to its original license.
+
+As contribuições originais do Git Review estão sob a [licença MIT](LICENSE). O código adaptado do Herdr continua sujeito à licença de origem.
