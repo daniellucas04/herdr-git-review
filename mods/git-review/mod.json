@@ -1,0 +1,19 @@
+{
+  "place": "none",
+  "title": "Revisão Git / Git Review",
+  "overlay": {
+    "kind": "window",
+    "width": 0.9,
+    "height": 0.88
+  },
+  "palette": [
+    {
+      "title": "Revisão Git / Git Review",
+      "command": "mod.open",
+      "args": {
+        "name": "git-review"
+      },
+      "words": "diff alterações arquivos changes files"
+    }
+  ]
+}
